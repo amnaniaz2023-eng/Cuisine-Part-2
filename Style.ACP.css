@@ -1,0 +1,36 @@
+#intro {
+    background-color: wheat;
+    color: brown;
+}
+
+ol:first child {
+    background-color: bisque;
+    color: saddlebrown;
+}
+
+.regional_cuisine {
+    background-color: honeydew;
+    color: darkred;
+}
+
+#header:hover {
+    color: orangered;
+}
+
+div ul {
+    color: forestgreen;
+}
+
+#nutrition,
+#conclusion:hover {
+    color: lightblue
+}
+
+ul:first-child,
+:last-child {
+    color: teal;
+}
+
+*:first-child {
+    color: palegreen;
+}
